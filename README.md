@@ -4,7 +4,7 @@
 
 # NagorikPay WHMCS Gateway Module
 
-Accept payments in WHMCS through [NagorikPay](https://nagorikpay.com) (bKash, Nagad, Rocket, card and bank).
+Accept payments in WHMCS through [NagorikPay](https://nagorikpay.com) (bKash, Nagad, Rocket, Upay and bank).
 
 ## Installation
 
