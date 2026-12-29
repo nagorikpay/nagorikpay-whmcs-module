@@ -37,4 +37,6 @@ Accept payments in WHMCS through [NagorikPay](https://nagorikpay.com) (bKash, Na
 
 ## Support
 
-Developed by [RONGO IT](https://rongoit.com).
+- Website: https://nagorikpay.com
+- Email: support@nagorikpay.com
+- Developer docs: https://nagorikpay.com/developers
