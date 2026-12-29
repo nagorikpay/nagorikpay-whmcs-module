@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/nagorikpay/nagorikpay/main/assets/logo.png" alt="NagorikPay" width="340" />
+</p>
+
 # NagorikPay WHMCS Gateway Module
 
 Accept payments in WHMCS through [NagorikPay](https://nagorikpay.com) (bKash, Nagad, Rocket, card and bank).
